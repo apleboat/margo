@@ -1,5 +1,7 @@
 # Changelog
 
+Release notes for MARGO. See the [README](README.md) for the product overview and the [roadmap](ROADMAP.md) for planned work.
+
 ## v0.5.0 (December 2026)
 
 Adds in-app documentation and a new workspace design. The checks are unchanged.
