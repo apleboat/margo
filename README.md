@@ -23,7 +23,7 @@ MARGO applies to logo work in general.
 - Marks numbered findings on the artwork so related issues can be reviewed together.
 - Recommends a specific change when the evidence is strong, and says when a difference is only worth reviewing.
 - Explains the design principle behind a finding, with its sources.
-- Includes in-app documentation: 37 pages across seven sections on how to use MARGO, the design knowledge behind it, and how each check measures artwork.
+- Includes in-app documentation: 38 pages across seven sections on how to use MARGO, the design knowledge behind it, and how each check measures artwork.
 
 Uneven spacing, asymmetry, and optical adjustments can all be intentional.
 
@@ -47,11 +47,11 @@ The Java engine runs the measurements, fixed rules, and design-knowledge policy.
 
 ## Status
 
-MARGO is available at https://margo.tools. It starts with SVG logos.
+MARGO is publicly available at https://margo.tools, free for personal and client work, with 50 of 84 checks implemented. It starts with SVG logos.
 
-No account is required. Uploaded SVGs are processed in memory and not stored on MARGO's servers. MARGO includes 50 implemented geometry checks.
+No account is required. Uploaded SVGs are processed in memory and not stored on MARGO's servers.
 
-v0.5.0 adds in-app documentation and a redesigned workspace. See the [changelog](CHANGELOG.md) for release history and the [roadmap](ROADMAP.md) for what comes next.
+The current version is v0.5.1. It makes MARGO public and adds a new workspace design, Settings and close-up views of findings. See the [changelog](CHANGELOG.md) for release history and the [roadmap](ROADMAP.md) for what comes next.
 
 This repository is a product showcase. It does not contain MARGO's source code, and nothing in it is licensed for use, copying, or redistribution. See [LICENSE](LICENSE).
 

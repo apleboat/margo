@@ -2,6 +2,26 @@
 
 Release notes for MARGO. See the [README](README.md) for the product overview and the [roadmap](ROADMAP.md) for planned work.
 
+## v0.5.1 (January 1, 2027)
+
+MARGO is now available to everyone at https://margo.tools. It is free for personal and client work, with no login. 50 of 84 checks are implemented.
+
+### Added
+
+- Public hosting, a landing page, Terms of Service, a Privacy Policy and a site footer.
+- A Roadmap page in the docs.
+- Settings pages: choose what MARGO looks for, how strict the checks are and how logos look when you open them.
+- Backups of every logo, past check and decision, which can be added to any browser.
+- Close-up views that show where an edge should be and how far off it is.
+- Keyboard shortcuts for opening findings, fitting the logo and uploading.
+- Three checks: the corners of nested rounded shapes, shapes drawn twice in the same place, and sides that almost meet.
+
+### Changed
+
+- The workspace has a new design. Findings are numbered squares on the artwork with a matching list below it. This replaces the Tray, Loupe and Proof layouts.
+- Mark as intentional is now the one decision in the workspace. It replaces accept, ignore and choose another value.
+- Pointed and round letters that pass the flat ones by a usual amount are no longer flagged as off-center.
+
 ## v0.5.0 (December 2026)
 
 Adds in-app documentation and a new workspace design. The checks are unchanged.
@@ -29,7 +49,7 @@ Decides what is worth a designer's attention.
 ### Changed
 
 - Findings that describe one problem are one card.
-- Very small differences appear only in the Debug workspace.
+- Very small differences no longer appear in the designer workspace.
 
 ### Known limitations
 
@@ -64,7 +84,7 @@ Makes what MARGO already does easier to understand. The measurements are unchang
 - Tray, Loupe and Proof layouts for reviewing findings.
 - Findings, Grid, Guides, Clear space and Construction toggles.
 - Keyboard navigation: the arrow keys step through findings and Escape clears the selection.
-- A separate Debug workspace with every inspection setting and the full report.
+- A separate Debug workspace with every inspection setting and the full report. It is now a local development tool and is not available on margo.tools.
 
 ### Changed
 
@@ -81,7 +101,7 @@ Adds the Geometry Linter.
 - Findings grouped by what they share, so one underlying issue is not reported many times.
 - Stable result ids, so a finding keeps its identity between inspections and can be acknowledged.
 - A coverage statement that says what an inspection could and could not evaluate.
-- Review view for designers and Debug view with full measurement detail.
+- Review view for designers and Debug view with full measurement detail. Debug is now a local development tool and is not available on margo.tools.
 - Findings highlighted on the artwork.
 
 ### Changed
