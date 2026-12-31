@@ -22,7 +22,6 @@ See the [changelog](CHANGELOG.md) for details and the [README](README.md) for th
 
 ### v0.6.0: Designer Experience and Validation
 
-- Make the existing app smoother and easier to use.
 - Reduce incorrect warnings on typography and improve handling of optical corrections and intentional differences.
 - Improve finding priorities and construction grids.
 - Support more of the SVG files that designers use.
