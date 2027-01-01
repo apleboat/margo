@@ -2,6 +2,23 @@
 
 Release notes for MARGO. See the [README](README.md) for the product overview and the [roadmap](ROADMAP.md) for planned work.
 
+## v0.5.2 (January 1, 2027)
+
+Makes the list of findings calmer. The checks are unchanged.
+
+### Added
+
+- Distances also show how much of the logo's width they are.
+- A line under the findings says whether the whole file was checked.
+- Blueprint says when a logo has no circles or straight edges.
+
+### Changed
+
+- Findings that MARGO says to keep are now notes, and tiny differences are grouped under "Minor, likely optical". Neither counts as something to review.
+- Circles are easier to see in Blueprint.
+- On phones, hints say what to tap, and labels and buttons stay off the spot being inspected.
+- Keyboard access is better, and pages no longer jump while they load.
+
 ## v0.5.1 (January 1, 2027)
 
 MARGO is now available to everyone at https://margo.tools. It is free for personal and client work, with no login. 50 of 84 checks are implemented.
