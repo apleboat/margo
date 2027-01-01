@@ -10,12 +10,14 @@ Makes the list of findings calmer. The checks are unchanged.
 
 - Distances also show how much of the logo's width they are.
 - A line under the findings says whether the whole file was checked.
-- Blueprint says when a logo has no circles or straight edges.
+- Blueprint says when a logo has no circles or straight edges, and what the blue curves are.
+- When two edges don't line up, the advice says which shape to move where.
 
 ### Changed
 
 - Findings that MARGO says to keep are now notes, and tiny differences are grouped under "Minor, likely optical". Neither counts as something to review.
 - Circles are easier to see in Blueprint.
+- Groups in the findings list can be open together, and long descriptions are no longer cut off.
 - On phones, hints say what to tap, and labels and buttons stay off the spot being inspected.
 - Keyboard access is better, and pages no longer jump while they load.
 
