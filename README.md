@@ -51,7 +51,7 @@ MARGO is publicly available at https://margo.tools, free for personal and client
 
 No account is required. Uploaded SVGs are processed in memory and not stored on MARGO's servers.
 
-The current version is v0.5.1. It makes MARGO public and adds a new workspace design, Settings and close-up views of findings. See the [changelog](CHANGELOG.md) for release history and the [roadmap](ROADMAP.md) for what comes next.
+The current version is v0.5.2. It separates notes and tiny differences from what is worth reviewing, and shows distances as a share of the logo's width. See the [changelog](CHANGELOG.md) for release history and the [roadmap](ROADMAP.md) for what comes next.
 
 This repository is a product showcase. It does not contain MARGO's source code, and nothing in it is licensed for use, copying, or redistribution. See [LICENSE](LICENSE).
 

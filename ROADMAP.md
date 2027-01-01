@@ -2,9 +2,9 @@
 
 MARGO helps designers check and refine the details of their logos before delivery. It measures alignment, spacing, proportions, and shapes, then shows what deserves another look and why. The designer decides what to change and what to keep.
 
-**Current version:** v0.5.1, a working early release. It is publicly available at https://margo.tools, free for personal and client work, with 50 of 84 checks implemented.
+**Current version:** v0.5.2, a working early release. It is publicly available at https://margo.tools, free for personal and client work, with 50 of 84 checks implemented.
 
-The current v0.5.1 release starts with SVG logos. Supporting other file formats is a later decision. Future versions and priorities may change based on testing with designers. No release dates are set.
+The current v0.5.2 release starts with SVG logos. Supporting other file formats is a later decision. Future versions and priorities may change based on testing with designers. No release dates are set.
 
 ## Released
 
@@ -16,6 +16,7 @@ The current v0.5.1 release starts with SVG logos. Supporting other file formats 
 | v0.4.0 to v0.4.2 | Recommendations based on design knowledge and context |
 | v0.5.0 | In-app documentation and redesigned workspace |
 | v0.5.1 | Public launch at margo.tools |
+| v0.5.2 | Calmer findings and phone fixes |
 
 See the [changelog](CHANGELOG.md) for details and the [README](README.md) for the product overview.
 
